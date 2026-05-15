@@ -42,6 +42,35 @@ const projects = [
     badge: "Group · Data Collection",
     badgeColor: "#7b5ea7",
   },
+  {
+    title: "Bias in Fine-Tuned Language Models",
+    period: "2026",
+    org: "Research Project",
+    type: "research",
+    description:
+      "A research-based NLP project that explores whether fine-tuning language models on biased datasets can itself introduce or amplify social bias in AI systems.",
+    points: [
+      "Analyzed the impact of fine-tuning on bias generation in language models.",
+      "Studied bias amplification during NLP model training and evaluation.",
+      "Worked with transformer-based language models and fine-tuning techniques.",
+      "Explored ethical AI concepts, fairness, and responsible machine learning.",
+    ],
+    skills: [
+      "Python",
+      "NLP",
+      "Machine Learning",
+      "Transformers",
+      "Bias Detection",
+      "Research",
+      "GitHub",
+    ],
+    github:
+      "https://github.com/Sujato-Dutta/Can-Fine-Tuning-Language-Models-on-Bias-itself-Introduce-Bias",
+    color: "#5b8def",
+    icon: "🤖",
+    badge: "Research · NLP",
+    badgeColor: "#5b8def",
+  },
 ];
 
 const Projects = () => {
